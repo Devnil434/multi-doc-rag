@@ -6,10 +6,10 @@ A high-performance Retrieval-Augmented Generation (RAG) system built using Hybri
 
 ## Screenshot
 
-<img width="1919" height="1018" alt="Screenshot 2026-03-01 192924" src="https://github.com/user-attachments/assets/cc09eaf8-d945-4f30-a3f3-b94b80ff50fe" />
 <img width="1918" height="866" alt="Screenshot 2026-03-01 192943" src="https://github.com/user-attachments/assets/4a79c486-c6a4-42b7-b021-685edeb5fd3f" />
 <img width="1909" height="864" alt="Screenshot 2026-03-01 192955" src="https://github.com/user-attachments/assets/c655df29-a997-4e22-9eda-3c8f06b6e1aa" />
 
+---
 
 ## 🚀 Features
 
